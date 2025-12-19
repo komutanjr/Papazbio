@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walsefsanesi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: url('https://i.ibb.co/1GbsTtDy/4dea778d65bd2791adac584f83faec9a.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #fff;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(5px);
+            border-radius: 24px;
+            padding: 40px 30px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #00c6ff;
+            box-shadow: 0 0 25px #00c6ff;
+            margin: 0 auto 25px;
+            display: block;
+        }
+
+        .name {
+            font-size: 2.8rem;
+            font-weight: bold;
+            margin-bottom: 40px;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            background: linear-gradient(to right, #FF0000, #CC0000);
+            color: white;
+            padding: 18px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 0 6px 0 rgba(140, 0, 0, 0.8);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 0 rgba(140, 0, 0, 0.8);
+        }
+        .btn:active {
+            transform: translateY(2px);
+            box-shadow: 0 3px 0 rgba(140, 0, 0, 0.8);
+        }
+
+        .btn-contact {
+            background: linear-gradient(to right, #25D366, #128C7E);
+            box-shadow: 0 6px 0 rgba(18, 110, 94, 0.8);
+        }
+        .btn-contact:hover {
+            box-shadow: 0 9px 0 rgba(18, 110, 94, 0.8);
+        }
+
+        .btn-telegram {
+            background: linear-gradient(to right, #0088cc, #006699);
+            box-shadow: 0 6px 0 rgba(0, 80, 120, 0.8);
+        }
+        .btn-telegram:hover {
+            box-shadow: 0 9px 0 rgba(0, 80, 120, 0.8);
+        }
+
+        .btn i {
+            font-size: 1.4rem;
+        }
+
+        .contact-info {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 10px;
+            border-left: 4px solid #00c6ff;
+        }
+        .contact-info p {
+            margin: 8px 0;
+            font-size: 1.05rem;
+            word-break: break-word;
+        }
+        .contact-label {
+            font-weight: bold;
+            color: #00c6ff;
+            display: inline-block;
+            min-width: 90px;
+            text-align: left;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 15px;
+            }
+            .container {
+                padding: 30px 20px;
+            }
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+            .name {
+                font-size: 2.2rem;
+            }
+            .btn {
+                padding: 16px;
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://i.ibb.co/whs7VgD4/48332bc0806fde445727c1d266c6f6ed.jpg" alt="Profil Resmi" class="profile-pic">
+        <h1 class="name">Yüce Papaz ! </h1>
+
+        <div class="buttons">
+            <a href="https://youtube.com/@yucepapaz?si=Q1F8jFbxlzY1bKfY" target="_blank" class="btn">
+                <i class="fab fa-youtube"></i> YouTube Kanalı
+            </a>
+
+            <a href="https://wa.me/905423608979" target="_blank" class="btn btn-contact">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+
+            <a href="https://t.me/YucePapazz" target="_blank" class="btn btn-telegram">
+                <i class="fab fa-telegram"></i> Telegram
+            </a>
+        </div>
+
+        <div class="contact-info">
+            <p><span class="contact-label">WhatsApp:</span> +90 5423608979</p>
+            <p><span class="contact-label">Telegram:</span> @YucePapazz</p>
+            <p><i>Üstteki Seçenek lerden Bana Ulaşabilirsiniz ^^</i></p>
+        </div>
+    </div>
+</body>
+</html>
